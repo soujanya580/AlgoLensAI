@@ -1,0 +1,7 @@
+{
+  "name": " AlgoLens AI",
+  "description": "A world-class visual DSA educator that transforms complex coding problems into intuitive, animated stories and cinematic video explanations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
